@@ -2,7 +2,7 @@
 
 An interactive Arabic-language platform for learning Python programming, created by **Zaid Abu Alshaar**.
 
-**Live site:** [python.zaiddev.com](https://python.zaiddev.com)
+**Live site:** [python.zaiddev.com](https://zaidabualshaar.github.io/PythonWithZaid.github.io/)
 
 ## Overview
 
